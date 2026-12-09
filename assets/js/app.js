@@ -61,8 +61,11 @@
     if (select) select.value = lang;
 
     document.querySelectorAll("[data-email]").forEach(function (el) {
-      const address = t(lang, "apply.email");
-      el.setAttribute("href", "mailto:" + address);
+      const key = el.dataset.emailKey || "apply.email";
+      const address = t(lang, key);
+      let href = "mailto:" + address;
+      if (el.dataset.emailSubject) href += "?subject=" + encodeURIComponent(el.dataset.emailSubject);
+      el.setAttribute("href", href);
       if (el.dataset.email === "text") el.textContent = address;
     });
 
