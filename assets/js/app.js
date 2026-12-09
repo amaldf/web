@@ -50,6 +50,10 @@
       el.innerHTML = t(lang, el.getAttribute("data-i18n-html"));
     });
 
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      el.setAttribute("alt", t(lang, el.getAttribute("data-i18n-alt")));
+    });
+
     const meta = META[page];
     if (meta) {
       document.title = t(lang, meta.title);

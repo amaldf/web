@@ -2,3 +2,5 @@
 .~lock.*#
 _site/
 /*.md
+/*.jpeg
+/*.jpg

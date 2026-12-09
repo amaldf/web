@@ -922,3 +922,39 @@ window.AMALDF_PAGE_META = {
   };
   for (const lang of Object.keys(extra)) Object.assign(window.AMALDF_I18N[lang], extra[lang]);
 })();
+
+(function () {
+  const extra = {
+    en: {
+      "memorial.imgAlt": "Concept rendering of a seated statue of Jacky Liang wearing a chef's hat, on a subway bench with a plaque reading In Loving Memory of Jacky Liang.",
+      "memorial.imgCap": "Concept rendering — not an approved design.",
+      "memorial.imgCredit": "Image: @DavidJHarrisJr"
+    },
+    zh: {
+      "memorial.imgAlt": "概念效果图：梁杰才的坐姿铜像，戴厨师帽，坐在地铁站台长椅上，铭牌写着 In Loving Memory of Jacky Liang。",
+      "memorial.imgCap": "概念效果图，非已批准的设计。",
+      "memorial.imgCredit": "图片：@DavidJHarrisJr"
+    },
+    ko: {
+      "memorial.imgAlt": "요리사 모자를 쓴 Jacky Liang의 좌상 동상 콘셉트 이미지. 지하철 벤치에 앉아 있고 명판에는 In Loving Memory of Jacky Liang이라고 적혀 있습니다.",
+      "memorial.imgCap": "콘셉트 이미지이며 승인된 디자인이 아닙니다.",
+      "memorial.imgCredit": "이미지: @DavidJHarrisJr"
+    },
+    ja: {
+      "memorial.imgAlt": "コック帽をかぶったJacky Liangの座像のコンセプト画像。地下鉄のベンチに座り、銘板には In Loving Memory of Jacky Liang とあります。",
+      "memorial.imgCap": "コンセプト画像であり、承認されたデザインではありません。",
+      "memorial.imgCredit": "画像: @DavidJHarrisJr"
+    },
+    th: {
+      "memorial.imgAlt": "ภาพคอนเซปต์รูปปั้นท่านั่งของ Jacky Liang สวมหมวกเชฟ นั่งบนม้านั่งในสถานีรถไฟใต้ดิน มีแผ่นจารึก In Loving Memory of Jacky Liang",
+      "memorial.imgCap": "ภาพคอนเซปต์ ไม่ใช่ดีไซน์ที่ได้รับอนุมัติ",
+      "memorial.imgCredit": "ภาพ: @DavidJHarrisJr"
+    },
+    vi: {
+      "memorial.imgAlt": "Hình phối cảnh tượng ngồi của Jacky Liang đội mũ đầu bếp, ngồi trên ghế băng ở ga tàu điện ngầm, bảng ghi In Loving Memory of Jacky Liang.",
+      "memorial.imgCap": "Hình phối cảnh — không phải thiết kế đã được phê duyệt.",
+      "memorial.imgCredit": "Hình: @DavidJHarrisJr"
+    }
+  };
+  for (const lang of Object.keys(extra)) Object.assign(window.AMALDF_I18N[lang], extra[lang]);
+})();
