@@ -16,11 +16,11 @@
 
 ## Pages
 
-- [Home](https://amaldf.github.io/web/): what the fund covers and the five legal requirements of self-defense in New York
-- [About](https://amaldf.github.io/web/about.html): founding context, governance (aid committee, conflicts, recusal), annual reporting
-- [FAQ](https://amaldf.github.io/web/faq.html): does the fund encourage fighting; comparison with the 1992 Los Angeles model; who can apply; what aid covers
-- [Rules](https://amaldf.github.io/web/rules.html): full text, Articles 1-29
-- [Apply](https://amaldf.github.io/web/apply.html): required documents, timelines, grounds for refusal
+- [Home](https://amaldf.com/): what the fund covers and the five legal requirements of self-defense in New York
+- [About](https://amaldf.com/about.html): founding context, governance (aid committee, conflicts, recusal), annual reporting
+- [FAQ](https://amaldf.com/faq.html): does the fund encourage fighting; comparison with the 1992 Los Angeles model; who can apply; what aid covers
+- [Rules](https://amaldf.com/rules.html): full text, Articles 1-29
+- [Apply](https://amaldf.com/apply.html): required documents, timelines, grounds for refusal
 
 ## Language
 

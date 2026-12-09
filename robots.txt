@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amaldf.github.io/web/sitemap.xml
+Sitemap: https://amaldf.com/sitemap.xml
