@@ -1,0 +1,27 @@
+# Asian Mutual Aid Legal Defense Fund (AMALDF)
+
+> AMALDF is a 501(c)(3) nonprofit legal aid fund based in New York City. It helps Asian residents who face criminal or civil proceedings after lawful self-defense or defense of others pay for legal representation and related costs. It does not fund fines, damages, or bail, and it does not encourage force beyond what New York law permits.
+
+## Key facts
+
+- Legal name: Asian Mutual Aid Legal Defense Fund (AMALDF)
+- Chinese name: 亚裔互助法律辩护基金
+- Status: 501(c)(3) nonprofit; donation-funded; not a membership program; not insurance; no promise of a fixed amount or full coverage
+- Service area: New York City's five boroughs and the surrounding commuter area
+- Legal basis: New York Penal Law § 35.15 (use of force in defense of self or a third person; no general stand-your-ground in public)
+- Aid types: criminal defense costs; civil defense and counterclaims; community legal-capacity training grants
+- Review: normally 14 days; 72-hour urgent review where an arrest-related deadline is imminent
+- Exclusions: no aid for provoking, first strike, mutual combat, clearly excessive force, weapons, armed patrols, or political advocacy
+- Contact: apply@amaldf.org
+
+## Pages
+
+- [Home](https://amaldf.github.io/web/): what the fund covers and the five legal requirements of self-defense in New York
+- [About](https://amaldf.github.io/web/about.html): founding context, governance (aid committee, conflicts, recusal), annual reporting
+- [FAQ](https://amaldf.github.io/web/faq.html): does the fund encourage fighting; comparison with the 1992 Los Angeles model; who can apply; what aid covers
+- [Rules](https://amaldf.github.io/web/rules.html): full text, Articles 1-29
+- [Apply](https://amaldf.github.io/web/apply.html): required documents, timelines, grounds for refusal
+
+## Language
+
+English and Chinese are fully translated. Korean, Japanese, Thai, and Vietnamese cover navigation, the home page, and the apply page; other pages fall back to English pending legal review.

@@ -768,3 +768,27 @@ window.AMALDF_PAGE_META = {
   };
   for (const lang of Object.keys(extra)) Object.assign(window.AMALDF_I18N[lang], extra[lang]);
 })();
+
+(function () {
+  const extra = {
+    en: {
+      "facts.title": "At a glance",
+      "facts.name_l": "Legal name", "facts.name_v": "Asian Mutual Aid Legal Defense Fund (AMALDF)",
+      "facts.status_l": "Status", "facts.status_v": "501(c)(3) nonprofit; donation-funded, not insurance",
+      "facts.scope_l": "Service area", "facts.scope_v": "New York City and the surrounding commuter area",
+      "facts.focus_l": "Focus", "facts.focus_v": "Lawful self-defense and defense of others",
+      "facts.basis_l": "Legal basis", "facts.basis_v": "New York Penal Law § 35.15",
+      "facts.aid_l": "Aid", "facts.aid_v": "Criminal defense costs; civil defense and counterclaims; community training grants"
+    },
+    zh: {
+      "facts.title": "关键事实",
+      "facts.name_l": "法律名称", "facts.name_v": "亚裔互助法律辩护基金（AMALDF）",
+      "facts.status_l": "性质", "facts.status_v": "501(c)(3) 非营利；捐赠资助型，非保险",
+      "facts.scope_l": "服务范围", "facts.scope_v": "纽约市五大区及周边通勤区域",
+      "facts.focus_l": "关注", "facts.focus_v": "合法自卫与第三人防卫",
+      "facts.basis_l": "法律基准", "facts.basis_v": "纽约州刑法第 35.15 条",
+      "facts.aid_l": "援助", "facts.aid_v": "刑事辩护费用；民事防御与反诉；社区培训资助"
+    }
+  };
+  for (const lang of Object.keys(extra)) Object.assign(window.AMALDF_I18N[lang], extra[lang]);
+})();

@@ -9,6 +9,10 @@
 
   function detect() {
     try {
+      const q = new URLSearchParams(location.search).get("lang");
+      if (q && SUPPORTED.indexOf(q) !== -1) return q;
+    } catch (e) {}
+    try {
       const saved = localStorage.getItem(STORE_KEY);
       if (saved && SUPPORTED.indexOf(saved) !== -1) return saved;
     } catch (e) {}
@@ -83,6 +87,11 @@
         if (SUPPORTED.indexOf(select.value) !== -1) {
           current = select.value;
           apply(current);
+          try {
+            const url = new URL(location.href);
+            url.searchParams.set("lang", current);
+            history.replaceState(null, "", url);
+          } catch (e) {}
         }
       });
     }
